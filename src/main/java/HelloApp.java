@@ -1,11 +1,12 @@
 public class HelloApp {
     public static void main(String[] args) {
-        String name = "World"; // The default name
-        
         if (args.length > 0) {
-            name = args[0];    // Overwrite it if a name is provided
+            // Join all provided names with a space
+            String allNames = String.join(" ", args);
+            System.out.println("Hello, " + allNames + "!");
+        } else {
+            // Default message if no names are provided
+            System.out.println("Hello, World!");
         }
-        
-        System.out.println("Hello, " + name + "!");
     }
 }
